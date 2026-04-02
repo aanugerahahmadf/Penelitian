@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Filament-3.x-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/NativePHP-Mobile-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PHP-8.5-purple?style=for-the-badge&logo=php" />
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Web-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Platform-IOS And Android%20%7C%20Web-green?style=for-the-badge" />
 </p>
 
 <p align="center">
